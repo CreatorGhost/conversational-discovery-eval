@@ -341,7 +341,7 @@ parameter string. It is illustration only: nothing is sent to any real store, an
 <span class="bad">&#10007;</span> = filters not exactly right. Cases marked in red have at least one turn where the agent's filters were wrong.</p>
 {per_turn_html(per_turn, systems)}
 
-<footer>Built on public data, not affiliated with Voyado or Wayfair. Catalogue and relevance labels: WANDS (Wayfair
+<footer>Code and data: <a href="https://github.com/CreatorGhost/conversational-discovery-eval">github.com/CreatorGhost/conversational-discovery-eval</a>. Built on public data, not affiliated with Voyado or Wayfair. Catalogue and relevance labels: WANDS (Wayfair
 ANnotation DataSet, MIT licence), commit {esc(meta['commit'][:10])}. The repository keeps only the attributes of products that some
 system returned, plus the scripts that rebuild everything from the pinned download. Run date {esc(meta['fetched'])}. Model:
 gemini-2.5-flash via the public Gemini API. MIT licence.</footer>
